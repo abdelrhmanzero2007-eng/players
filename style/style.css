@@ -1,0 +1,63 @@
+:root {
+  --round: #faebd7;
+  --orange: #f9aa44;
+  --laigt: #ceb99d;
+}
+.container {
+  background-color: var(--round);
+}
+
+.container-items {
+  width: 95%;
+  height: 95%;
+  padding: 30px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.items-content {
+  height: 95%;
+  width: 95%;
+  padding: 30px;
+}
+.content-item img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+.left,
+.right {
+  color: #fff;
+  font-size: 20px;
+  padding: 4px 7px;
+  border-radius: 50%;
+  cursor: pointer;
+  background-color: var(--laigt);
+}
+.content-item {
+  padding: 10px;
+  height: 99%;
+  width: 95%;
+}
+h1 {
+  font-size: 25px;
+  font-weight: 700;
+}
+.fa-quote-left {
+  color: var(--orange);
+  font-size: 30px;
+}
+
+.classint {
+  font-weight: 800;
+}
+.dots span{
+color: var(--laigt);
+padding: 10px;
+
+}
+
+.active {
+  color: var(--orange);
+}
